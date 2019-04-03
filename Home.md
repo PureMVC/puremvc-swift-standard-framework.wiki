@@ -1,11 +1,10 @@
 ## [PureMVC](http://puremvc.github.com/) Swift Standard Framework
 
-PureMVC is a lightweight framework for creating applications based upon the classic [Model-View-Controller](http://en.wikipedia.org/wiki/Model-view-controller) design meta-pattern. This is the specific implementation for the AS3 language, and the reference implementation for all other PureMVC Ports. It does not support [modular programming](http://en.wikipedia.org/wiki/Modular_programming) since it uses [Singletons](http://en.wikipedia.org/wiki/Singleton_pattern) as Core actors rather than the [Multiton](http://en.wikipedia.org/wiki/Multiton) used in the [MultiCore](https://github.com/PureMVC/puremvc-swift-multicore-framework/wiki) Version.
+PureMVC is a lightweight framework for creating applications based upon the classic [Model-View-Controller](http://en.wikipedia.org/wiki/Model-view-controller) design meta-pattern. This is the specific implementation for the [Swift](https://developer.apple.com/swift/) language. It does not support [modular programming](http://en.wikipedia.org/wiki/Modular_programming) since it uses [Singletons](http://en.wikipedia.org/wiki/Singleton_pattern) as Core actors rather than the [Multiton](http://en.wikipedia.org/wiki/Multiton) used in the [MultiCore](https://github.com/PureMVC/puremvc-swift-multicore-framework/wiki) Version.
 
 * [API Docs](http://puremvc.org/pages/docs/Swift/standard/)
 * [Unit Tests](http://puremvc.github.io/images/Swift/unittest/standard.png)
 * [Discussion](http://forums.puremvc.org/index.php?board=120)
-* [Standard Version Overview Presentation](http://puremvc.tv/#P100)
 
 ## Demos
 * [Employee Admin](https://github.com/PureMVC/puremvc-swift-demo-uikit-employeeadmin/wiki)
@@ -16,16 +15,18 @@ PureMVC is a lightweight framework for creating applications based upon the clas
 * [State Machine](https://github.com/PureMVC/puremvc-swift-util-statemachine/wiki)
 
 ## Status
-Production - [Version 1.0.](https://github.com/PureMVC/puremvc-swift-standard-framework/blob/master/VERSION)
+Production - [Version 1.3](https://github.com/PureMVC/puremvc-swift-standard-framework/blob/master/VERSION)
 
 ## Platforms / Technologies
 * [Swift](http://en.wikipedia.org/wiki/Swift_(programming_language))
 * [iOS](http://en.wikipedia.org/wiki/IOS)
-* [Mac OS](http://en.wikipedia.org/wiki/Mac_OS)
+* [watchOS](https://en.wikipedia.org/wiki/WatchOS)
+* [tvOS](https://en.wikipedia.org/wiki/TvOS)
+* [MacOS](https://en.wikipedia.org/wiki/MacOS)
 
 ## License
-* PureMVC Standard Framework for Swift - Copyright © 2015-2025 Saad Shams
-* PureMVC - Copyright © 2015-2025 [Futurescale, Inc](http://futurescale.com) 
+* PureMVC Standard Framework for Swift - Copyright © 2015-2019 [Saad Shams](https://www.linkedin.com/in/muizz/) 
+* PureMVC - Copyright © 2015-2019 [Futurescale, Inc](http://futurescale.com) 
 * All rights reserved.
 
 * Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
